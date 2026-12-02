@@ -1,0 +1,634 @@
+{
+  "date": "2026-12-02",
+  "scope": "39 Peah catalog items, 28 new and 11 old. Content-based reclassification; original Drive IDs preserved.",
+  "method": "Reviewed 12 evenly spaced video frames per new file and 7 per old file, comparing recognizable law, quotations, and examples with Mishnah Peah. This is sampled visual content review, not full audio transcription or comprehensive Torah accuracy review. Titles and prior catalog labels were not treated as proof. Each item includes observed timestamps/evidence, primary chapter and confirmed or related Mishnah topics. 'זיקה' denotes topic association only, not an exact lesson; cross-tractate videos identified explicitly. No invented missing lessons.",
+  "references": [
+    "https://mechon-mamre.org/b/h/h12.htm",
+    "https://he.wikisource.org/wiki/משנה_פאה",
+    "https://he.wikisource.org/wiki/משנה_פאה_א",
+    "https://he.wikisource.org/wiki/משנה_פאה_ב",
+    "https://he.wikisource.org/wiki/משנה_פאה_ד",
+    "https://he.wikisource.org/wiki/משנה_פאה_ה",
+    "https://he.wikisource.org/wiki/משנה_פאה_ו",
+    "https://he.wikisource.org/wiki/משנה_פאה_ז"
+  ],
+  "numbering": "Standard printed numbering; Mechon Mamre gives different numbering for late chapter 3 (bracketed standard numbering). No affected assigned item.",
+  "catalog": [
+    {
+      "id": "1ef-p8iFRYe0QYres2ETpKzKpmyIK8xGU",
+      "title": "פרק א׳, משניות א׳, ב׳, ד׳ — מתנות עניים",
+      "section": "p-a",
+      "label": "פרק א׳",
+      "tractate": "peah",
+      "chapter": 1,
+      "mishnayot": [
+        1,
+        2,
+        4
+      ],
+      "kind": "סקירה",
+      "sourceTitle": "מסכת פאה: מתנות עניים",
+      "evidence": "132: אלו דברים שאין להם שיעור; 202: שלושת גורמי שיעור הפאה; 237–272: חמשת תנאי החיוב.",
+      "note": "סקירה של כמה משניות."
+    },
+    {
+      "id": "1RjKqNuaTuihq36hQ9j0Uw8tF1-tmS9IV",
+      "title": "פרק א׳, משניות א׳, ב׳, ג׳, ד׳ — הלכות הקציר",
+      "section": "p-a",
+      "label": "פרק א׳",
+      "tractate": "peah",
+      "chapter": 1,
+      "mishnayot": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "kind": "סקירה",
+      "sourceTitle": "פרק א׳ — הלכות קציר",
+      "evidence": "83: דברים שאין להם שיעור; 131: שישים; 179–227: פאה באמצע; 276: פטורים.",
+      "note": "סקירה של כמה משניות."
+    },
+    {
+      "id": "1Zc7Jhzqx1R33MDFmaB4lG0dBFJfrZ6wS",
+      "title": "פרק א׳, משניות א׳, ב׳, ג׳, ד׳ — יסודות מצוות הפאה",
+      "section": "p-a",
+      "label": "פרק א׳",
+      "tractate": "peah",
+      "chapter": 1,
+      "mishnayot": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "kind": "סקירה",
+      "sourceTitle": "יסודות מצוות הפאה",
+      "evidence": "דגימות 164–346: ללא שיעור/שישים, מקום ההפרשה בתחילה ובאמצע, תנאי חיוב ופטורים.",
+      "note": "סקירה של כמה משניות."
+    },
+    {
+      "id": "174sBHXu9ghY521na3jvM6PzLzbQY1GFC",
+      "title": "פרק א׳, משניות א׳, ב׳, ג׳, ד׳ — מערכת הרווחה — מסכת פאה",
+      "section": "p-a",
+      "label": "פרק א׳",
+      "tractate": "peah",
+      "chapter": 1,
+      "mishnayot": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "kind": "סקירה",
+      "sourceTitle": "מערכת הרווחה: מסכת פאה",
+      "evidence": "155: אלו דברים; 221–253: אחד משישים וגורמי שיעור; 286–319: תחילת/אמצע/סוף; 351: תנאי חיוב.",
+      "note": "סקירה של כמה משניות."
+    },
+    {
+      "id": "14OFthcl37NMk5XIPbUilhcrrzkBMIKVg",
+      "title": "פרק א׳, משניות א׳, ב׳, ד׳, ו׳ — חקלאות ורווחה בעת העתיקה",
+      "section": "p-a",
+      "label": "פרק א׳",
+      "tractate": "peah",
+      "chapter": 1,
+      "mishnayot": [
+        1,
+        2,
+        4,
+        6
+      ],
+      "kind": "סקירה",
+      "sourceTitle": "חקלאות ורווחה בעת העתיקה",
+      "evidence": "100–154: שיעור הפאה; 180: התאמת השיעור; 207: תנאי חיוב; 234: מירוח.",
+      "note": "סקירה של כמה משניות."
+    },
+    {
+      "id": "1GS1L_ueraSPEwWQMPNEqZFBf-hJfKsAI",
+      "title": "פרק א׳, משניות א׳, ב׳, ד׳, ו׳ — כלכלת החסד",
+      "section": "p-a",
+      "label": "פרק א׳",
+      "tractate": "peah",
+      "chapter": 1,
+      "mishnayot": [
+        1,
+        2,
+        4,
+        6
+      ],
+      "kind": "סקירה",
+      "sourceTitle": "כלכלת החסד — משנה פאה",
+      "evidence": "שבע דגימות: חמש החובות ללא שיעור (49–98 שנ׳), אחד משישים (155), תנאי חיוב (212), מירוח (269).",
+      "note": "סקירה של כמה משניות. הסרטון מונה רק שלושה מתוך חמשת התנאים לחיוב."
+    },
+    {
+      "id": "1lvqC1FZPOAMr5Ie2NE21O2WtbuEJFn9Q",
+      "title": "פרק א׳, משניות א׳, ג׳, ד׳, ו׳ — מצוות חקלאיות ושורשי הצדקה",
+      "section": "p-a",
+      "label": "פרק א׳",
+      "tractate": "peah",
+      "chapter": 1,
+      "mishnayot": [
+        1,
+        3,
+        4,
+        6
+      ],
+      "kind": "סקירה",
+      "sourceTitle": "מצוות חקלאיות ושורשי הצדקה",
+      "evidence": "120–152: חמש מצוות ותלמוד תורה; 184–217: תנאי חיוב; 281: מקום ההפרשה; 313–345: גורן ומירוח.",
+      "note": "סקירה של כמה משניות."
+    },
+    {
+      "id": "1jXDTIjZPBuyTwW85SnQg30JhO4cJqvfd",
+      "title": "פרק א׳, משנה א׳ — הדי הקדמונים — שפה והלכה במשנה",
+      "section": "p-a",
+      "label": "פרק א׳",
+      "tractate": "peah",
+      "chapter": 1,
+      "mishnayot": [
+        1
+      ],
+      "kind": "משולב",
+      "sourceTitle": "הדי הקדמונים: שפה והלכה במשנה",
+      "evidence": "106–163: ברכות א׳ א׳; 220: אלו דברים שאין להם שיעור; 248–277: הסבר הפאה.",
+      "note": "סרטון משולב. הסרטון עוסק גם בלשון חז״ל ובמסכת ברכות; רק חלקו עוסק בפאה א׳ א׳."
+    },
+    {
+      "id": "1vBDzRkelsL0EsmnHfof7OthSyYKB2rPy",
+      "title": "פרק א׳, משנה א׳ — יסודות רבניים — הלכה ומעשה",
+      "section": "p-a",
+      "label": "פרק א׳",
+      "tractate": "peah",
+      "chapter": 1,
+      "mishnayot": [
+        1
+      ],
+      "kind": "משולב",
+      "sourceTitle": "יסודות רבניים: הלכה ומעשה",
+      "evidence": "141: פסוק השכחה; 178: דברים שאין להם שיעור; 215 ואילך: משפט וקריאת שמע.",
+      "note": "סרטון משולב. סרטון רב־נושאי, כולל פאה א׳ א׳ וברכות; אינו שיעור מלא במשנה יחידה."
+    },
+    {
+      "id": "1d0g0WSOYHEOBxh4NGGkqvMVQ0u7_QJUN",
+      "title": "פרק א׳, משנה ב׳ — שיעור הפאה",
+      "section": "p-a",
+      "label": "פרק א׳",
+      "tractate": "peah",
+      "chapter": 1,
+      "mishnayot": [
+        2
+      ],
+      "kind": "ממוקד",
+      "sourceTitle": "פרק א׳, משנה ב׳",
+      "evidence": "196: גודל השדה, מספר העניים ורוב הענווה.",
+      "note": ""
+    },
+    {
+      "id": "1tc91HJHM2P40e0yVPI2NhGZUwAqh2ct7",
+      "title": "פרק א׳, משניות ב׳, ד׳ — חקלאות עתיקה — אידיאל ומציאות",
+      "section": "p-a",
+      "label": "פרק א׳",
+      "tractate": "peah",
+      "chapter": 1,
+      "mishnayot": [
+        2,
+        4
+      ],
+      "kind": "סקירה",
+      "sourceTitle": "חקלאות עתיקה — אידיאל ומציאות",
+      "evidence": "95: אחד משישים; 151: חמשת תנאי הפאה; יתר הסרטון חקלאות ומדידה.",
+      "note": "סקירה של כמה משניות."
+    },
+    {
+      "id": "1qJ20vOReR88ox8xxA9eyDReRdB3vANr7",
+      "title": "פרק א׳, משניות ב׳, ג׳, ו׳ — עולמו של החקלאי בימי המשנה",
+      "section": "p-a",
+      "label": "פרק א׳",
+      "tractate": "peah",
+      "chapter": 1,
+      "mishnayot": [
+        2,
+        3,
+        6
+      ],
+      "kind": "סקירה",
+      "sourceTitle": "עולמו של החקלאי בימי המשנה",
+      "evidence": "218: מקום ההפרשה; 246–274: אחד משישים; 303: הפטור לפני מירוח.",
+      "note": "סקירה של כמה משניות."
+    },
+    {
+      "id": "1bXaClMfHxO9RUHcFcPy3MXDZzbT3SQAr",
+      "title": "פרק א׳, משנה ב׳ — חוק ושפה בעת העתיקה",
+      "section": "p-a",
+      "label": "פרק א׳",
+      "tractate": "peah",
+      "chapter": 1,
+      "mishnayot": [
+        2
+      ],
+      "kind": "משולב",
+      "sourceTitle": "חוק ושפה בעת העתיקה",
+      "evidence": "172: מתנות עניים; 208: אחד משישים; יתר הסרטון שפה, קריאת שמע ובתי דין.",
+      "note": "סרטון משולב. סרטון רב־נושאי; ההתאמה לפאה א׳ ב׳ היא לחלק ממנו בלבד."
+    },
+    {
+      "id": "1MXr6lCAuQEGCbSyGz8Yve9RAtG6Hz6VU",
+      "title": "פרק א׳, משנה ב׳ — מציאות חייה של המשנה",
+      "section": "p-a",
+      "label": "פרק א׳",
+      "tractate": "peah",
+      "chapter": 1,
+      "mishnayot": [
+        2
+      ],
+      "kind": "משולב",
+      "sourceTitle": "מציאות חייה של המשנה",
+      "evidence": "112–172: ברכות; 262–322: מתנות עניים והתאמת השיעור לגודל השדה ולרוב העניים.",
+      "note": "סרטון משולב. סרטון משולב עם ברכות ולשון חז״ל; לא שיעור בלעדי בפאה."
+    },
+    {
+      "id": "1NUtrwqDqyS2D5RhtWNKkG_vGhqQmh9pk",
+      "title": "פרק א׳, משניות ב׳, ד׳ — המציאות הנסתרת במשנה",
+      "section": "p-a",
+      "label": "פרק א׳",
+      "tractate": "peah",
+      "chapter": 1,
+      "mishnayot": [
+        2,
+        4
+      ],
+      "kind": "משולב",
+      "sourceTitle": "המציאות הנסתרת במשנה",
+      "evidence": "149: זמן קריאת שמע; 175: שיעור הפאה; 200: תנאי חיוב; 226: מעשרות וטהרה.",
+      "note": "סרטון משולב. סרטון רב־נושאי; החלק על פאה מתאים לא׳ ב׳ וד׳."
+    },
+    {
+      "id": "1wVEp0zrhMrZ05L_lMx8E-0XZqBluhRhZ",
+      "title": "פרק א׳, משנה ג׳ — מסע הקציר — מהשדה אל הנפש",
+      "section": "p-a",
+      "label": "פרק א׳",
+      "tractate": "peah",
+      "chapter": 1,
+      "mishnayot": [
+        3
+      ],
+      "kind": "ממוקד",
+      "sourceTitle": "מסע הקציר — מהשדה אל הנפש",
+      "evidence": "65: נותנין פאה מתחילת השדה ומאמצעה; 103–142: תנאי סוף השדה והפקר.",
+      "note": ""
+    },
+    {
+      "id": "1jE37VCEdeyO0GyJUvV3gUkbHxM3sj7y3",
+      "title": "פרק א׳, משנה ג׳ — נוטל מאמצע השדה",
+      "section": "p-a",
+      "label": "פרק א׳",
+      "tractate": "peah",
+      "chapter": 1,
+      "mishnayot": [
+        3
+      ],
+      "kind": "ממוקד",
+      "sourceTitle": "פרק ב׳ — נוטל מאמצע השדה",
+      "evidence": "35: קציר מאמצע השדה; 190: הסיבות למקום הפאה. הנושא מתאים לא׳ ג׳.",
+      "note": "שם הקובץ מציין פרק ב׳, אך תוכנו עוסק בעיקר במיקום הפאה, נושא א׳ ג׳."
+    },
+    {
+      "id": "1JKP6jERcZxpmHbnrzkWopCf37LPAu2GK",
+      "title": "פרק א׳, משנה ד׳ — קניין, עוני והחקלאי התנאי",
+      "section": "p-a",
+      "label": "פרק א׳",
+      "tractate": "peah",
+      "chapter": 1,
+      "mishnayot": [
+        4
+      ],
+      "kind": "ממוקד",
+      "sourceTitle": "קניין, עוני והחקלאי התנאי",
+      "evidence": "128–181: שדה פרטי לעומת הפקר; 154: ונשמר למעוטי הפקר; 235: מירוח.",
+      "note": "קשור גם לא׳ ו׳ ולו׳ א׳; העיקר הוא תנאי 'ונשמר'."
+    },
+    {
+      "id": "1yR6QAMABKWQ91xdlAO8291tIuq920yqU",
+      "title": "פרק א׳, משנה ד׳ — חוסר קרקע והפקר",
+      "section": "p-a",
+      "label": "פרק א׳ · זיקה",
+      "tractate": "peah",
+      "chapter": 1,
+      "mishnayot": [
+        4
+      ],
+      "kind": "זיקה",
+      "sourceTitle": "פרק ד׳, משנה ח׳ — חוסר קרקע והפקר",
+      "evidence": "121–147: הפקר שדה וחיוב פאה; 223: הפקר.",
+      "note": "שיוך נושאי בלבד; אין אימות של התאמה מלאה. הסרטון מציין ד׳ ח׳, אך זו משנה על הקדש ומעשרות. נושא ההפקר קשור לא׳ ד׳ ולו׳ א׳; אין התאמה מלאה."
+    },
+    {
+      "id": "1xJFIYNKaNUUYVsjFuR8uA_gc59hBc3zd",
+      "title": "פרק א׳, משנה ו׳ — דרמה בגורן — מירוח והפקר",
+      "section": "p-a",
+      "label": "פרק א׳",
+      "tractate": "peah",
+      "chapter": 1,
+      "mishnayot": [
+        6
+      ],
+      "kind": "ממוקד",
+      "sourceTitle": "מסכת פאה: דרמה בגורן",
+      "evidence": "93: הפקר לפני/אחרי קציר; 161: מירוח; 229–263: חיוב במעשר; 365: לפני ואחרי מירוח.",
+      "note": "הסרטון מזכיר ד׳ י״א, אבל התוכן המרכזי מתאים לא׳ ו׳; ד׳ י״א עוסקת בחורי נמלים."
+    },
+    {
+      "id": "1PZoIc-Jvo7-Y9Ka2FpGRYC-lcYCqCtQ-",
+      "title": "פרק א׳, משנה ו׳ — מבט לעומק — מירוח ומעשרות",
+      "section": "p-a",
+      "label": "פרק א׳",
+      "tractate": "peah",
+      "chapter": 1,
+      "mishnayot": [
+        6
+      ],
+      "kind": "ממוקד",
+      "sourceTitle": "פרק א׳, משנה ו׳ — מבט לעומק",
+      "evidence": "155: ציטוט המשנה על פאה ופטור עד מירוח; 212–269: שלבי עבודה ופטור.",
+      "note": ""
+    },
+    {
+      "id": "1Ryim01amcChqtJ-3TtwI9I8rgurDYVi2",
+      "title": "פרק ב׳, משנה א׳ — חוצצין ומפסיקין",
+      "section": "p-b",
+      "label": "פרק ב׳",
+      "tractate": "peah",
+      "chapter": 2,
+      "mishnayot": [
+        1
+      ],
+      "kind": "ממוקד",
+      "sourceTitle": "פרק א׳, משנה ד׳ — חוצצין",
+      "evidence": "27: נחל חוצה שדה; 148: הנחל, השלולית, דרכי ושבילי יחיד ורבים.",
+      "note": "כותרת הקובץ א׳ ד׳ שגויה ביחס לתוכן; ההבחנה בסרטון בין חוצצין למפסיקין דורשת בדיקה."
+    },
+    {
+      "id": "1p-OD5eD7pIW811V5sCBZhhW3IXjTe9sE",
+      "title": "פרק ב׳, משנה ה׳ — כלאים וגבולות הנתינה",
+      "section": "p-b",
+      "label": "פרק ב׳",
+      "tractate": "peah",
+      "chapter": 2,
+      "mishnayot": [
+        5
+      ],
+      "kind": "ממוקד",
+      "sourceTitle": "פרק ב׳, משנה ה׳ — כלאים וגבולות הנתינה",
+      "evidence": "37–64: שני מינים, ערימת חיטה ושעורה והפרשת פאה נפרדת.",
+      "note": ""
+    },
+    {
+      "id": "1hBfhjUe6AjIuSw3cQSYU48dWs_r1A7sk",
+      "title": "פרק ב׳, משניות ז׳, ח׳ — השדה החרב — קציר באונס",
+      "section": "p-b",
+      "label": "פרק ב׳",
+      "tractate": "peah",
+      "chapter": 2,
+      "mishnayot": [
+        7,
+        8
+      ],
+      "kind": "ממוקד",
+      "sourceTitle": "פרק ב׳, משנה ח׳ — השדה החרב",
+      "evidence": "43: לסטים, גויים, נמלים, רוח ובהמה; 137: אובדן חצי יבול; 188: חיוב קציר.",
+      "note": ""
+    },
+    {
+      "id": "1aj7irFaYRWsRzI1_4Tg_J3wnQrBJF-g-",
+      "title": "פרק ג׳, משנה א׳ — מלבנות התבואה",
+      "section": "p-c",
+      "label": "פרק ג׳",
+      "tractate": "peah",
+      "chapter": 3,
+      "mishnayot": [
+        1
+      ],
+      "kind": "ממוקד",
+      "sourceTitle": "פרק ג׳ — מלבנות תבואה",
+      "evidence": "39: תבואה בין זיתים; 168: מחלוקת בית שמאי ובית הלל; 213: ראשי שורות מעורבים.",
+      "note": ""
+    },
+    {
+      "id": "1MBjzmF9i9nUnhhCR2vHR9QXH-ShQhD8u",
+      "title": "פרק ד׳, משניות א׳, ב׳ — פאה בדלית ובדקל",
+      "section": "p-d",
+      "label": "פרק ד׳ · זיקה",
+      "tractate": "peah",
+      "chapter": 4,
+      "mishnayot": [
+        1,
+        2
+      ],
+      "kind": "זיקה",
+      "sourceTitle": "פרק ד׳, משנה ב׳",
+      "evidence": "26–53: דלית ודקל; 113–173: טענות על פאה לכל דלית/אילן; 234–294: דרכי איסוף ועבודה.",
+      "note": "שיוך נושאי בלבד; אין אימות של התאמה מלאה. הדיון המוצג בשם רבן גמליאל אינו מחלוקת ד׳ ב׳; הנושא של חלוקת פאה בדלית ובדקל קרוב לד׳ א׳–ב׳ אך השיעור אינו נאמן במלואו."
+    },
+    {
+      "id": "1yy7jhoR9-ifUVtKKIGffHftE9c0V7cMy",
+      "title": "פרק ד׳, משנה ג׳ — מניעת השתלטות על הפאה",
+      "section": "p-d",
+      "label": "פרק ד׳",
+      "tractate": "peah",
+      "chapter": 4,
+      "mishnayot": [
+        3
+      ],
+      "kind": "ממוקד",
+      "sourceTitle": "פרק ד׳, משנה ג׳",
+      "evidence": "128: זריקת פאה, השתטחות ופריסת טלית; 150: מעבירין אותה הימנו.",
+      "note": ""
+    },
+    {
+      "id": "1rBoswnucYJaVs8xGXUtacdOw8GDzegOB",
+      "title": "פרק ד׳, משנה ז׳ — הקציר, הקודש והאדם",
+      "section": "p-d",
+      "label": "פרק ד׳",
+      "tractate": "peah",
+      "chapter": 4,
+      "mishnayot": [
+        7
+      ],
+      "kind": "ממוקד",
+      "sourceTitle": "פאה — הקציר, הקודש והאדם",
+      "evidence": "170–229: הקדשה ופדיון בקמה ובעומרים; 259: הבחנה בין קמה לעומרים.",
+      "note": ""
+    },
+    {
+      "id": "1Qb4XLcWAR2qD16O1v72m_YawHveBbeOx",
+      "title": "פרק ד׳, משנה ט׳ — הדרמה בשדה — זכייה עבור עני אחר",
+      "section": "p-d",
+      "label": "פרק ד׳",
+      "tractate": "peah",
+      "chapter": 4,
+      "mishnayot": [
+        9
+      ],
+      "kind": "ממוקד",
+      "sourceTitle": "מסכת פאה: הדרמה בשדה",
+      "evidence": "55–86: שמירת מתנה לעני נעדר; 148: מחלוקת רבי אליעזר וחכמים; 179–242: מיגו ותופס לבעל חוב.",
+      "note": ""
+    },
+    {
+      "id": "1QJYHaOsP4sbvUOhNnyfdNiAqDsMeBhQy",
+      "title": "פרק ה׳, משנה ז׳ — הגנה על העומר שנשכח",
+      "section": "p-e",
+      "label": "פרק ה׳ · זיקה",
+      "tractate": "peah",
+      "chapter": 5,
+      "mishnayot": [
+        7
+      ],
+      "kind": "זיקה",
+      "sourceTitle": "פרק ו׳, משנה ט׳",
+      "evidence": "44: כיסוי עומר באבן; 93–118: הנחה והגנה; 218–243: כיסויים.",
+      "note": "שיוך נושאי בלבד; אין אימות של התאמה מלאה. הנושא הקרוב הוא ה׳ ז׳ (כיסוי העומר בקש) וגם ו׳ ב׳; בסרטון לא נמצא ציטוט תואם במדויק. כותרת ו׳ ט׳ אינה תואמת את המשנה על צירוף סאה עקורה ושאינה עקורה."
+    },
+    {
+      "id": "1IhF3WzEhJFYdXws10RFxIwrl8Wj4b5UV",
+      "title": "פרק ה׳, משנה ח׳ — הגדיש והעומר השכוח",
+      "section": "p-e",
+      "label": "פרק ה׳ · זיקה",
+      "tractate": "peah",
+      "chapter": 5,
+      "mishnayot": [
+        8
+      ],
+      "kind": "זיקה",
+      "sourceTitle": "הגדיש והעומר השכוח",
+      "evidence": "92–141: גדיש שהתחילו/לא התחילו בו; 165–189: עומר גדול; 214: שלבי איסוף לגורן.",
+      "note": "שיוך נושאי בלבד; אין אימות של התאמה מלאה. זיקה לגמר מלאכת האיסוף בה׳ ח׳ ולגודל עומר בו׳ ו׳. הניסוח והמידות בסרטון אינם ציטוט נאמן למשנה; אין להציג כשיעור מדויק בה׳ ח׳."
+    },
+    {
+      "id": "1bhkunB7KXzi73URXnDniorSxpWazylKH",
+      "title": "פרק ו׳, משנה ב׳ — גבולות הזיכרון — סמוך לגפה ולגדיש",
+      "section": "p-f",
+      "label": "פרק ו׳",
+      "tractate": "peah",
+      "chapter": 6,
+      "mishnayot": [
+        2
+      ],
+      "kind": "ממוקד",
+      "sourceTitle": "פרק ו׳ — גבולות הזיכרון",
+      "evidence": "124–151: עומר ליד קיר וכלים ומחלוקת בית שמאי ובית הלל.",
+      "note": ""
+    },
+    {
+      "id": "1UICwUlP8FJBpE-rwIp-x1LOfeEXmt9sP",
+      "title": "פרק ו׳, משנה ג׳ — עומר שהחזיק בו והזיזו",
+      "section": "p-f",
+      "label": "פרק ו׳ · זיקה",
+      "tractate": "peah",
+      "chapter": 6,
+      "mishnayot": [
+        3
+      ],
+      "kind": "זיקה",
+      "sourceTitle": "פרק ו׳, משנה ח׳",
+      "evidence": "111–140: אחיזה, הזזה ושכחה; 170: השינוי המרחבי.",
+      "note": "שיוך נושאי בלבד; אין אימות של התאמה מלאה. הנושא הקרוב הוא עומר שהחזיק בו להוליכו לעיר, ו׳ ג׳. הסרטון נקרא ו׳ ח׳, וההסבר אינו ציטוט מדויק."
+    },
+    {
+      "id": "1-ac_tqHBhuXeAsU0Jxm9M0aVsBdqwSbg",
+      "title": "פרק ו׳, משנה ה׳ — גבולות השכחה — שניים ושלושה עומרים",
+      "section": "p-f",
+      "label": "פרק ו׳",
+      "tractate": "peah",
+      "chapter": 6,
+      "mishnayot": [
+        5
+      ],
+      "kind": "ממוקד",
+      "sourceTitle": "פרק ג׳, משנה ח׳ — גבולות השכחה",
+      "evidence": "166–201: שני עומרים שכחה ושלושה אינם שכחה; 236: מחלוקת בתי המדרש.",
+      "note": "כותרת הקובץ ג׳ ח׳ שגויה; יש גם אי־דיוקים בהצגת המחלוקת ובדוגמאות."
+    },
+    {
+      "id": "1Ea9KObcDwOAGPk1yj467OYKy_9T5nvAA",
+      "title": "פרק ו׳, משניות ה׳, ו׳ — דין שכחה — מספר העומרים וגודלם",
+      "section": "p-f",
+      "label": "פרק ו׳",
+      "tractate": "peah",
+      "chapter": 6,
+      "mishnayot": [
+        5,
+        6
+      ],
+      "kind": "ממוקד",
+      "sourceTitle": "פרק ג׳, משנה ז׳ — דין שכחה",
+      "evidence": "145: טבלת עומר אחד, שניים, שלושה ועומר עצום; 170: עומר גדול.",
+      "note": "כותרת הקובץ ג׳ ז׳ שגויה; התוכן עוסק בעיקר בו׳ ה׳–ו׳."
+    },
+    {
+      "id": "1kVyB5aI70gLoqrWhpJscmm-TZkGX-3T5",
+      "title": "פרק ו׳, משניות ו׳, ח׳ — העומר הענק — שתי סאות וקמה",
+      "section": "p-f",
+      "label": "פרק ו׳",
+      "tractate": "peah",
+      "chapter": 6,
+      "mishnayot": [
+        6,
+        8
+      ],
+      "kind": "ממוקד",
+      "sourceTitle": "פרק ו׳, משנה ג׳ — העומר הענק",
+      "evidence": "44–146: שתי סאות; 171–197: קמה ועומר.",
+      "note": "שם הקובץ ו׳ ג׳ שגוי. הנושא העיקרי הוא ו׳ ו׳; הסרטון גם מערב את דין קמה מצלת בו׳ ח׳."
+    },
+    {
+      "id": "19kjpKOvRRmROlAVMyRxIL7mM2uPnUQ3-",
+      "title": "פרק ו׳, משנה ו׳ — העומר הענק — עומר גדול ושני עומרים",
+      "section": "p-f",
+      "label": "פרק ו׳ · זיקה",
+      "tractate": "peah",
+      "chapter": 6,
+      "mishnayot": [
+        6
+      ],
+      "kind": "זיקה",
+      "sourceTitle": "פרק ו׳, משנה ב׳ — העומר הענק",
+      "evidence": "143–193: עומר גדול ושני עומרים, שיעור סאה.",
+      "note": "שיוך נושאי בלבד; אין אימות של התאמה מלאה. כותרת ו׳ ב׳ שגויה. המשנה בו׳ ו׳ עוסקת בסאתיים (לא בסאה) ובמחלוקת על שני עומרים; הסרטון מציג מידה שגויה."
+    },
+    {
+      "id": "1sI4dEt3QUVgVyoqZLJlZAZt1I4sOfGk7",
+      "title": "פרק ו׳, משנה ח׳ — עומר כנגד קמה",
+      "section": "p-f",
+      "label": "פרק ו׳",
+      "tractate": "peah",
+      "chapter": 6,
+      "mishnayot": [
+        8
+      ],
+      "kind": "ממוקד",
+      "sourceTitle": "פרק ו׳, משנה ד׳ — עומר כנגד קמה",
+      "evidence": "81: הגדרת קמה; 169: קמה ליד עומר קובעת את דין השכחה.",
+      "note": "הכותרת ו׳ ד׳ שגויה; דין קמה מצלת את העומר הוא ו׳ ח׳."
+    },
+    {
+      "id": "1Mu2eESjAUU6MBlz2C4102NzUy_zb6c--",
+      "title": "פרק ז׳, משניות ג׳, ד׳ — מתנות עניים בכרם — פרט ועוללות",
+      "section": "p-g",
+      "label": "פרק ז׳ · זיקה",
+      "tractate": "peah",
+      "chapter": 7,
+      "mishnayot": [
+        3,
+        4
+      ],
+      "kind": "זיקה",
+      "sourceTitle": "פרק ז׳, משנה א׳",
+      "evidence": "125–192: פסוקי פרט ועוללות והגדרות; 293: דיון בכרם כיחידה.",
+      "note": "שיוך נושאי בלבד; אין אימות של התאמה מלאה. הסרטון נקרא ז׳ א׳, אך משנה זו עוסקת בזית. הסקירה עוסקת בעיקר בפרט ובעוללות (ז׳ ג׳–ד׳), ולא נמצאה התאמה מלאה למשנה בודדת."
+    }
+  ],
+  "previousCommit": "a6e864ea70f5e44cfa1e512822a721682ea8f7cb",
+  "limitations": "Some source videos contain misleading or incorrect claims. They are retained for the user and marked with specific notes. Chapter 5 has related videos only, not verified exact Mishnah lessons. Chapter 8 has no identified video. Multiple topical items in chapter 1 overlap substantially; no editorial deletion without authorization."
+}
