@@ -1,0 +1,364 @@
+{
+  "date": "2026-12-02",
+  "sourceFolder": "1HDQ_wAlsCitAxY5ddxxBNGAgUtbNchlO",
+  "method": "Inspected three sampled frames from each of 29 unique newly listed videos; additional six frames for suspect or ambiguous videos. Verified six duplicate pairs byte-identical by SHA-256. Existing 11 Peah entries checked against Drive metadata and prior curation audit; not freshly played. Compared disputed topics against Mishnah text. Review entries are accessible but not presented as verified chapter lessons. No source files or sharing permissions changed. No new Berakhot file added because request was Peah.",
+  "sources": [
+    "https://he.wikisource.org/wiki/משנה_פאה_א",
+    "https://he.wikisource.org/wiki/משנה_פאה_ב",
+    "https://he.wikisource.org/wiki/משנה_פאה_ג",
+    "https://he.wikisource.org/wiki/משנה_פאה_ד",
+    "https://he.wikisource.org/wiki/משנה_פאה_ה",
+    "https://he.wikisource.org/wiki/משנה_פאה_ו"
+  ],
+  "previousPeah": 11,
+  "addedPeah": 28,
+  "peahTotal": 39,
+  "berakhotUnchanged": 38,
+  "duplicatePairs": [
+    {
+      "duplicate": "פאה_פרק_ו__גבולות_הזיכרון (1).mp4",
+      "original": "פאה_פרק_ו__גבולות_הזיכרון.mp4",
+      "sha256Identical": true
+    },
+    {
+      "duplicate": "פאה_ו___ד_____עומר_כנגד_קמה (1).mp4",
+      "original": "פאה_ו___ד_____עומר_כנגד_קמה.mp4",
+      "sha256Identical": true
+    },
+    {
+      "duplicate": "מסכת_פאה_ו_,_ג____העומר_הענק (1).mp4",
+      "original": "מסכת_פאה_ו_,_ג____העומר_הענק.mp4",
+      "sha256Identical": true
+    },
+    {
+      "duplicate": "משנה_פאה_ו__ב___העומר_הענק (1).mp4",
+      "original": "משנה_פאה_ו__ב___העומר_הענק.mp4",
+      "sha256Identical": true
+    },
+    {
+      "duplicate": "חוק_ושפה_בעת_העתיקה (1).mp4",
+      "original": "חוק_ושפה_בעת_העתיקה.mp4",
+      "sha256Identical": true
+    },
+    {
+      "duplicate": "הגדיש_והעומר_השכוח (1).mp4",
+      "original": "הגדיש_והעומר_השכוח.mp4",
+      "sha256Identical": true
+    }
+  ],
+  "catalog": [
+    {
+      "id": "1Zc7Jhzqx1R33MDFmaB4lG0dBFJfrZ6wS",
+      "title": "יסודות מצוות הפאה",
+      "section": "p-intro",
+      "label": "מבוא",
+      "tractate": "peah",
+      "source": "prior-catalog"
+    },
+    {
+      "id": "1tc91HJHM2P40e0yVPI2NhGZUwAqh2ct7",
+      "title": "חקלאות עתיקה — אידיאל ומציאות",
+      "section": "p-intro",
+      "label": "מבוא",
+      "tractate": "peah",
+      "source": "prior-catalog"
+    },
+    {
+      "id": "1GS1L_ueraSPEwWQMPNEqZFBf-hJfKsAI",
+      "title": "כלכלת החסד — משנה פאה",
+      "section": "p-intro",
+      "label": "מבוא",
+      "tractate": "peah",
+      "source": "prior-catalog"
+    },
+    {
+      "id": "1RjKqNuaTuihq36hQ9j0Uw8tF1-tmS9IV",
+      "title": "פרק א׳, משניות א׳–ד׳ — הלכות הקציר | סקירה",
+      "section": "p-a",
+      "label": "פרק א׳",
+      "tractate": "peah",
+      "source": "prior-catalog"
+    },
+    {
+      "id": "14OFthcl37NMk5XIPbUilhcrrzkBMIKVg",
+      "title": "פרק א׳ — חקלאות ורווחה בעת העתיקה | סקירה",
+      "section": "p-a",
+      "label": "פרק א׳",
+      "tractate": "peah",
+      "source": "חקלאות_ורווחה_בעת_העתיקה.mp4"
+    },
+    {
+      "id": "174sBHXu9ghY521na3jvM6PzLzbQY1GFC",
+      "title": "פרק א׳ — מערכת הרווחה: מסכת פאה | סקירה",
+      "section": "p-a",
+      "label": "פרק א׳",
+      "tractate": "peah",
+      "source": "מערכת_הרווחה__מסכת_פאה.mp4"
+    },
+    {
+      "id": "1lvqC1FZPOAMr5Ie2NE21O2WtbuEJFn9Q",
+      "title": "פרק א׳ — מצוות חקלאיות ושורשי הצדקה | סקירה",
+      "section": "p-a",
+      "label": "פרק א׳",
+      "tractate": "peah",
+      "source": "מצוות_חקלאיות_ושורשי_הצדקה.mp4"
+    },
+    {
+      "id": "1d0g0WSOYHEOBxh4NGGkqvMVQ0u7_QJUN",
+      "title": "פרק א׳, משנה ב׳ — מצוות פאה",
+      "section": "p-a",
+      "label": "פרק א׳",
+      "tractate": "peah",
+      "source": "prior-catalog"
+    },
+    {
+      "id": "1jE37VCEdeyO0GyJUvV3gUkbHxM3sj7y3",
+      "title": "פרק א׳, משנה ג׳ — נוטל מאמצע השדה | שיוך לפי נושא; טעון אימות הסרטון",
+      "section": "p-a",
+      "label": "פרק א׳",
+      "tractate": "peah",
+      "source": "prior-catalog"
+    },
+    {
+      "id": "1ef-p8iFRYe0QYres2ETpKzKpmyIK8xGU",
+      "title": "פרק א׳ — מתנות עניים ותנאי חיוב פאה | סקירה",
+      "section": "p-a",
+      "label": "פרק א׳",
+      "tractate": "peah",
+      "source": "מסכת_פאה__מתנות_עניים.mp4"
+    },
+    {
+      "id": "1PZoIc-Jvo7-Y9Ka2FpGRYC-lcYCqCtQ-",
+      "title": "פרק א׳, משנה ו׳ — מבט לעומק",
+      "section": "p-a",
+      "label": "פרק א׳",
+      "tractate": "peah",
+      "source": "prior-catalog"
+    },
+    {
+      "id": "1xJFIYNKaNUUYVsjFuR8uA_gc59hBc3zd",
+      "title": "פרק א׳, משנה ו׳ — דרמה בגורן: מירוח והפקר",
+      "section": "p-a",
+      "label": "פרק א׳",
+      "tractate": "peah",
+      "source": "מסכת_פאה__דרמה_בגורן.mp4"
+    },
+    {
+      "id": "1Ryim01amcChqtJ-3TtwI9I8rgurDYVi2",
+      "title": "פרק ב׳, משנה א׳ — חוצצין ומפסיקין | כותרת המקור שגויה",
+      "section": "p-b",
+      "label": "פרק ב׳",
+      "tractate": "peah",
+      "source": "משנה_פאה_א׳__ד׳_-_חוצצין.mp4"
+    },
+    {
+      "id": "1p-OD5eD7pIW811V5sCBZhhW3IXjTe9sE",
+      "title": "פרק ב׳, משנה ה׳ — כלאים וגבולות הנתינה",
+      "section": "p-b",
+      "label": "פרק ב׳",
+      "tractate": "peah",
+      "source": "prior-catalog"
+    },
+    {
+      "id": "1hBfhjUe6AjIuSw3cQSYU48dWs_r1A7sk",
+      "title": "פרק ב׳, משניות ז׳–ח׳ — שדה שנפגעה וקציר חלקי",
+      "section": "p-b",
+      "label": "פרק ב׳",
+      "tractate": "peah",
+      "source": "prior-catalog"
+    },
+    {
+      "id": "1aj7irFaYRWsRzI1_4Tg_J3wnQrBJF-g-",
+      "title": "פרק ג׳ — מלבנות תבואה",
+      "section": "p-c",
+      "label": "פרק ג׳",
+      "tractate": "peah",
+      "source": "prior-catalog"
+    },
+    {
+      "id": "1MBjzmF9i9nUnhhCR2vHR9QXH-ShQhD8u",
+      "title": "פרק ד׳, משנה ב׳ — חלוקה בדלית ובדקל",
+      "section": "p-d",
+      "label": "פרק ד׳",
+      "tractate": "peah",
+      "source": "מסכת_פאה_פרק_ד__משנה_ב_.mp4"
+    },
+    {
+      "id": "1yy7jhoR9-ifUVtKKIGffHftE9c0V7cMy",
+      "title": "פרק ד׳, משנה ג׳ — מניעת השתלטות על הפאה",
+      "section": "p-d",
+      "label": "פרק ד׳",
+      "tractate": "peah",
+      "source": "מסכת_פאה_-_פרק_ד_,_משנה_ג__.mp4"
+    },
+    {
+      "id": "1rBoswnucYJaVs8xGXUtacdOw8GDzegOB",
+      "title": "פרק ד׳ — הקציר, הקודש והאדם | הקדש ופדיון",
+      "section": "p-d",
+      "label": "פרק ד׳",
+      "tractate": "peah",
+      "source": "פאה_-_הקציר,_הקודש_והאדם.mp4"
+    },
+    {
+      "id": "1Qb4XLcWAR2qD16O1v72m_YawHveBbeOx",
+      "title": "פרק ד׳, משנה ט׳ — הדרמה בשדה: זכייה לעני אחר",
+      "section": "p-d",
+      "label": "פרק ד׳",
+      "tractate": "peah",
+      "source": "מסכת_פאה__הדרמה_בשדה.mp4"
+    },
+    {
+      "id": "1bhkunB7KXzi73URXnDniorSxpWazylKH",
+      "title": "פרק ו׳ — גבולות הזיכרון: עומר סמוך לגפה ולגדיש | עיון",
+      "section": "p-f",
+      "label": "פרק ו׳",
+      "tractate": "peah",
+      "source": "פאה_פרק_ו__גבולות_הזיכרון.mp4"
+    },
+    {
+      "id": "1Mu2eESjAUU6MBlz2C4102NzUy_zb6c--",
+      "title": "פרק ז׳ — מתנות עניים בכרם | מבוא; הכותרת ז׳, א׳ טעונה אימות",
+      "section": "p-g",
+      "label": "פרק ז׳",
+      "tractate": "peah",
+      "source": "מסכת_פאה___פרק_ז׳,_משנה_א׳.mp4"
+    },
+    {
+      "id": "1jXDTIjZPBuyTwW85SnQg30JhO4cJqvfd",
+      "title": "הדי הקדמונים: שפה והלכה במשנה",
+      "section": "p-extra",
+      "label": "העשרה",
+      "tractate": "peah",
+      "source": "הדי_הקדמונים__שפה_והלכה_במשנה.mp4"
+    },
+    {
+      "id": "1NUtrwqDqyS2D5RhtWNKkG_vGhqQmh9pk",
+      "title": "המציאות הנסתרת במשנה",
+      "section": "p-extra",
+      "label": "העשרה",
+      "tractate": "peah",
+      "source": "המציאות_הנסתרת_במשנה.mp4"
+    },
+    {
+      "id": "1wVEp0zrhMrZ05L_lMx8E-0XZqBluhRhZ",
+      "title": "העשרה מסכמת — מסע הקציר: מהשדה אל הנפש",
+      "section": "p-extra",
+      "label": "העשרה וסיכום",
+      "tractate": "peah",
+      "source": "prior-catalog"
+    },
+    {
+      "id": "1bXaClMfHxO9RUHcFcPy3MXDZzbT3SQAr",
+      "title": "חוק ושפה בעת העתיקה",
+      "section": "p-extra",
+      "label": "העשרה",
+      "tractate": "peah",
+      "source": "חוק_ושפה_בעת_העתיקה.mp4"
+    },
+    {
+      "id": "1vBDzRkelsL0EsmnHfof7OthSyYKB2rPy",
+      "title": "יסודות רבניים: הלכה ומעשה",
+      "section": "p-extra",
+      "label": "העשרה",
+      "tractate": "peah",
+      "source": "יסודות_רבניים__הלכה_ומעשה.mp4"
+    },
+    {
+      "id": "1MXr6lCAuQEGCbSyGz8Yve9RAtG6Hz6VU",
+      "title": "מציאות חייה של המשנה",
+      "section": "p-extra",
+      "label": "העשרה",
+      "tractate": "peah",
+      "source": "מציאות_חייה_של_המשנה.mp4"
+    },
+    {
+      "id": "1qJ20vOReR88ox8xxA9eyDReRdB3vANr7",
+      "title": "עולמו של החקלאי בימי המשנה",
+      "section": "p-extra",
+      "label": "העשרה",
+      "tractate": "peah",
+      "source": "עולמו_של_החקלאי_בימי_המשנה.mp4"
+    },
+    {
+      "id": "1JKP6jERcZxpmHbnrzkWopCf37LPAu2GK",
+      "title": "קניין, עוני והחקלאי התנאי",
+      "section": "p-extra",
+      "label": "העשרה",
+      "tractate": "peah",
+      "source": "קניין,_עוני_והחקלאי_התנאי.mp4"
+    },
+    {
+      "id": "1IhF3WzEhJFYdXws10RFxIwrl8Wj4b5UV",
+      "title": "הגדיש והעומר השכוח — טעון אימות מול המשנה",
+      "section": "p-review",
+      "label": "טעון אימות · כותרות או תוכן",
+      "tractate": "peah",
+      "source": "הגדיש_והעומר_השכוח.mp4"
+    },
+    {
+      "id": "1Ea9KObcDwOAGPk1yj467OYKy_9T5nvAA",
+      "title": "דין שכחה (במקור ג׳, ז׳) — כותרת שגויה; טעון אימות",
+      "section": "p-review",
+      "label": "טעון אימות · כותרות או תוכן",
+      "tractate": "peah",
+      "source": "משנה_פאה_ג_,_ז__דין_שכחה.mp4"
+    },
+    {
+      "id": "1-ac_tqHBhuXeAsU0Jxm9M0aVsBdqwSbg",
+      "title": "גבולות השכחה (במקור ג׳, ח׳) — נושא ו׳, ה׳; טעון אימות",
+      "section": "p-review",
+      "label": "טעון אימות · כותרות או תוכן",
+      "tractate": "peah",
+      "source": "פאה_ג_,_משנה_ח__גבולות_השכחה.mp4"
+    },
+    {
+      "id": "1yR6QAMABKWQ91xdlAO8291tIuq920yqU",
+      "title": "חוסר קרקע והפקר (במקור ד׳, ח׳) — טעון אימות",
+      "section": "p-review",
+      "label": "טעון אימות · כותרות או תוכן",
+      "tractate": "peah",
+      "source": "פאה_ד___ח__חוסר_קרקע_והפקר.mp4"
+    },
+    {
+      "id": "19kjpKOvRRmROlAVMyRxIL7mM2uPnUQ3-",
+      "title": "העומר הענק (במקור ו׳, ב׳) — נושא ו׳, ו׳; טעון אימות",
+      "section": "p-review",
+      "label": "טעון אימות · כותרות או תוכן",
+      "tractate": "peah",
+      "source": "משנה_פאה_ו__ב___העומר_הענק.mp4"
+    },
+    {
+      "id": "1kVyB5aI70gLoqrWhpJscmm-TZkGX-3T5",
+      "title": "העומר הענק (במקור ו׳, ג׳) — נושאים ו׳, ו׳–ח׳; טעון אימות",
+      "section": "p-review",
+      "label": "טעון אימות · כותרות או תוכן",
+      "tractate": "peah",
+      "source": "מסכת_פאה_ו_,_ג____העומר_הענק.mp4"
+    },
+    {
+      "id": "1sI4dEt3QUVgVyoqZLJlZAZt1I4sOfGk7",
+      "title": "עומר כנגד קמה (במקור ו׳, ד׳) — נושא ו׳, ח׳; טעון אימות",
+      "section": "p-review",
+      "label": "טעון אימות · כותרות או תוכן",
+      "tractate": "peah",
+      "source": "פאה_ו___ד_____עומר_כנגד_קמה.mp4"
+    },
+    {
+      "id": "1UICwUlP8FJBpE-rwIp-x1LOfeEXmt9sP",
+      "title": "עומר שניטל ממקומו (במקור ו׳, ח׳) — נושא ו׳, ג׳; טעון אימות",
+      "section": "p-review",
+      "label": "טעון אימות · כותרות או תוכן",
+      "tractate": "peah",
+      "source": "מסכת_פאה,_פ״ו_מ״ח_.mp4"
+    },
+    {
+      "id": "1QJYHaOsP4sbvUOhNnyfdNiAqDsMeBhQy",
+      "title": "הגנה על עומר שנשכח (במקור ו׳, ט׳) — טעון אימות",
+      "section": "p-review",
+      "label": "טעון אימות · כותרות או תוכן",
+      "tractate": "peah",
+      "source": "משנה_פאה_פרק_ו__משנה_ט__.mp4"
+    }
+  ],
+  "notAdded": "ברכות_א׳__ממיקרו_למקרו.mp4 (outside requested tractate)"
+}
