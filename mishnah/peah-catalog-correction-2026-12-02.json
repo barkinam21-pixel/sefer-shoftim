@@ -1,0 +1,316 @@
+{
+  "date": "2026-12-02",
+  "reason": "User reported confusing and incorrect ordering after previous catalog edit.",
+  "policy": "Use chapter/mishnah explicitly stated in source file or video title for catalog order; do not silently change source labels. Source labels are not verification of the content. Where conflicting or uncertain, preserve a separate note. General videos without explicit chapter go to intro or supplementary; no invented numbering. Original 39 Peah IDs preserved. All 38 Berakhot records unchanged.",
+  "textReferences": [
+    "https://mechon-mamre.org/b/h/h12.htm",
+    "https://he.wikisource.org/wiki/משנה_פאה"
+  ],
+  "limitations": "Catalog correction based on source file names already verified, previously sampled frames, and Mishnah comparison. Not a full playback/transcription or Torah review.",
+  "catalog": [
+    {
+      "id": "1RjKqNuaTuihq36hQ9j0Uw8tF1-tmS9IV",
+      "title": "פרק א׳ — הלכות קציר",
+      "section": "p-a",
+      "label": "פרק א׳",
+      "tractate": "peah"
+    },
+    {
+      "id": "1d0g0WSOYHEOBxh4NGGkqvMVQ0u7_QJUN",
+      "title": "פרק א׳, משנה ב׳",
+      "section": "p-a",
+      "label": "פרק א׳",
+      "tractate": "peah",
+      "mishnah": 2
+    },
+    {
+      "id": "1Ryim01amcChqtJ-3TtwI9I8rgurDYVi2",
+      "title": "פרק א׳, משנה ד׳ — חוצצין",
+      "section": "p-a",
+      "label": "פרק א׳",
+      "tractate": "peah",
+      "note": "זהו המספור בכותרת הסרטון. הנושא של חציית השדה מתאים לפרק ב׳, משנה א׳.",
+      "mishnah": 4
+    },
+    {
+      "id": "1PZoIc-Jvo7-Y9Ka2FpGRYC-lcYCqCtQ-",
+      "title": "פרק א׳, משנה ו׳ — מבט לעומק",
+      "section": "p-a",
+      "label": "פרק א׳",
+      "tractate": "peah",
+      "mishnah": 6
+    },
+    {
+      "id": "1jE37VCEdeyO0GyJUvV3gUkbHxM3sj7y3",
+      "title": "פרק ב׳ — נוטל מאמצע השדה",
+      "section": "p-b",
+      "label": "פרק ב׳",
+      "tractate": "peah",
+      "note": "פרק ב׳ מופיע בשם הקובץ; הנושא של נתינת פאה מאמצע השדה מופיע בפרק א׳, משנה ג׳. אין כאן שיוך מאומת למשנה מסוימת בפרק ב׳."
+    },
+    {
+      "id": "1p-OD5eD7pIW811V5sCBZhhW3IXjTe9sE",
+      "title": "פרק ב׳, משנה ה׳ — כלאים וגבולות הנתינה",
+      "section": "p-b",
+      "label": "פרק ב׳",
+      "tractate": "peah",
+      "mishnah": 5
+    },
+    {
+      "id": "1hBfhjUe6AjIuSw3cQSYU48dWs_r1A7sk",
+      "title": "פרק ב׳, משנה ח׳ — השדה החרב",
+      "section": "p-b",
+      "label": "פרק ב׳",
+      "tractate": "peah",
+      "mishnah": 8
+    },
+    {
+      "id": "1aj7irFaYRWsRzI1_4Tg_J3wnQrBJF-g-",
+      "title": "פרק ג׳ — מלבנות תבואה",
+      "section": "p-c",
+      "label": "פרק ג׳",
+      "tractate": "peah"
+    },
+    {
+      "id": "1Ea9KObcDwOAGPk1yj467OYKy_9T5nvAA",
+      "title": "פרק ג׳, משנה ז׳ — דין שכחה",
+      "section": "p-c",
+      "label": "פרק ג׳",
+      "tractate": "peah",
+      "note": "המספור הוא מכותרת הסרטון; נושא השכחה אינו תואם את משנה ג׳, ז׳ בנוסח המקובל.",
+      "mishnah": 7
+    },
+    {
+      "id": "1-ac_tqHBhuXeAsU0Jxm9M0aVsBdqwSbg",
+      "title": "פרק ג׳, משנה ח׳ — גבולות השכחה",
+      "section": "p-c",
+      "label": "פרק ג׳",
+      "tractate": "peah",
+      "note": "המספור הוא מכותרת הסרטון; הדיון במספר עומרים שייך לפרק ו׳, משנה ה׳.",
+      "mishnah": 8
+    },
+    {
+      "id": "1MBjzmF9i9nUnhhCR2vHR9QXH-ShQhD8u",
+      "title": "פרק ד׳, משנה ב׳",
+      "section": "p-d",
+      "label": "פרק ד׳",
+      "tractate": "peah",
+      "mishnah": 2
+    },
+    {
+      "id": "1yy7jhoR9-ifUVtKKIGffHftE9c0V7cMy",
+      "title": "פרק ד׳, משנה ג׳",
+      "section": "p-d",
+      "label": "פרק ד׳",
+      "tractate": "peah",
+      "mishnah": 3
+    },
+    {
+      "id": "1yR6QAMABKWQ91xdlAO8291tIuq920yqU",
+      "title": "פרק ד׳, משנה ח׳ — חוסר קרקע והפקר",
+      "section": "p-d",
+      "label": "פרק ד׳",
+      "tractate": "peah",
+      "note": "שם הסרטון נשמר. משנה ד׳, ח׳ בנוסח המשנה עוסקת בהקדש ובפדיון; השיוך של תוכן הסרטון אינו מאומת.",
+      "mishnah": 8
+    },
+    {
+      "id": "1bhkunB7KXzi73URXnDniorSxpWazylKH",
+      "title": "פרק ו׳ — גבולות הזיכרון",
+      "section": "p-f",
+      "label": "פרק ו׳",
+      "tractate": "peah"
+    },
+    {
+      "id": "19kjpKOvRRmROlAVMyRxIL7mM2uPnUQ3-",
+      "title": "פרק ו׳, משנה ב׳ — העומר הענק",
+      "section": "p-f",
+      "label": "פרק ו׳",
+      "tractate": "peah",
+      "note": "שם הסרטון נשמר. נושא העומר הגדול מופיע במשניות נוספות בפרק ו׳; אין לראות במספור אימות לתוכן.",
+      "mishnah": 2
+    },
+    {
+      "id": "1kVyB5aI70gLoqrWhpJscmm-TZkGX-3T5",
+      "title": "פרק ו׳, משנה ג׳ — העומר הענק",
+      "section": "p-f",
+      "label": "פרק ו׳",
+      "tractate": "peah",
+      "note": "שם הסרטון נשמר; הדוגמאות של עומר גדול וסאתיים אינן הנושא המרכזי של משנה ו׳, ג׳.",
+      "mishnah": 3
+    },
+    {
+      "id": "1sI4dEt3QUVgVyoqZLJlZAZt1I4sOfGk7",
+      "title": "פרק ו׳, משנה ד׳ — עומר כנגד קמה",
+      "section": "p-f",
+      "label": "פרק ו׳",
+      "tractate": "peah",
+      "note": "שם הסרטון נשמר; הנושא של קמה המצלת את העומר מופיע במשנה ו׳, ח׳.",
+      "mishnah": 4
+    },
+    {
+      "id": "1UICwUlP8FJBpE-rwIp-x1LOfeEXmt9sP",
+      "title": "פרק ו׳, משנה ח׳",
+      "section": "p-f",
+      "label": "פרק ו׳",
+      "tractate": "peah",
+      "note": "שם הסרטון נשמר; נמצאה אי־התאמה אפשרית בין הכותרת לתוכן, ולא בוצע אימות מלא.",
+      "mishnah": 8
+    },
+    {
+      "id": "1QJYHaOsP4sbvUOhNnyfdNiAqDsMeBhQy",
+      "title": "פרק ו׳, משנה ט׳",
+      "section": "p-f",
+      "label": "פרק ו׳",
+      "tractate": "peah",
+      "note": "שם הסרטון נשמר; נמצאה אי־התאמה אפשרית בין הכותרת לתוכן, ולא בוצע אימות מלא.",
+      "mishnah": 9
+    },
+    {
+      "id": "1Mu2eESjAUU6MBlz2C4102NzUy_zb6c--",
+      "title": "פרק ז׳, משנה א׳",
+      "section": "p-g",
+      "label": "פרק ז׳",
+      "tractate": "peah",
+      "note": "שם הסרטון נשמר; התוכן עוסק גם בכרם. משנה ז׳, א׳ עוסקת בשכחת זיתים.",
+      "mishnah": 1
+    },
+    {
+      "id": "14OFthcl37NMk5XIPbUilhcrrzkBMIKVg",
+      "title": "חקלאות ורווחה בעת העתיקה",
+      "section": "p-intro",
+      "label": "מבוא",
+      "tractate": "peah"
+    },
+    {
+      "id": "1tc91HJHM2P40e0yVPI2NhGZUwAqh2ct7",
+      "title": "חקלאות עתיקה — אידיאל ומציאות",
+      "section": "p-intro",
+      "label": "מבוא",
+      "tractate": "peah"
+    },
+    {
+      "id": "1Zc7Jhzqx1R33MDFmaB4lG0dBFJfrZ6wS",
+      "title": "יסודות מצוות הפאה",
+      "section": "p-intro",
+      "label": "מבוא",
+      "tractate": "peah"
+    },
+    {
+      "id": "1GS1L_ueraSPEwWQMPNEqZFBf-hJfKsAI",
+      "title": "כלכלת החסד — משנה פאה",
+      "section": "p-intro",
+      "label": "מבוא",
+      "tractate": "peah"
+    },
+    {
+      "id": "1ef-p8iFRYe0QYres2ETpKzKpmyIK8xGU",
+      "title": "מסכת פאה: מתנות עניים",
+      "section": "p-intro",
+      "label": "מבוא",
+      "tractate": "peah"
+    },
+    {
+      "id": "174sBHXu9ghY521na3jvM6PzLzbQY1GFC",
+      "title": "מערכת הרווחה: מסכת פאה",
+      "section": "p-intro",
+      "label": "מבוא",
+      "tractate": "peah"
+    },
+    {
+      "id": "1lvqC1FZPOAMr5Ie2NE21O2WtbuEJFn9Q",
+      "title": "מצוות חקלאיות ושורשי הצדקה",
+      "section": "p-intro",
+      "label": "מבוא",
+      "tractate": "peah"
+    },
+    {
+      "id": "1IhF3WzEhJFYdXws10RFxIwrl8Wj4b5UV",
+      "title": "הגדיש והעומר השכוח",
+      "section": "p-extra",
+      "label": "העשרה",
+      "tractate": "peah"
+    },
+    {
+      "id": "1jXDTIjZPBuyTwW85SnQg30JhO4cJqvfd",
+      "title": "הדי הקדמונים: שפה והלכה במשנה",
+      "section": "p-extra",
+      "label": "העשרה",
+      "tractate": "peah"
+    },
+    {
+      "id": "1NUtrwqDqyS2D5RhtWNKkG_vGhqQmh9pk",
+      "title": "המציאות הנסתרת במשנה",
+      "section": "p-extra",
+      "label": "העשרה",
+      "tractate": "peah"
+    },
+    {
+      "id": "1bXaClMfHxO9RUHcFcPy3MXDZzbT3SQAr",
+      "title": "חוק ושפה בעת העתיקה",
+      "section": "p-extra",
+      "label": "העשרה",
+      "tractate": "peah"
+    },
+    {
+      "id": "1vBDzRkelsL0EsmnHfof7OthSyYKB2rPy",
+      "title": "יסודות רבניים: הלכה ומעשה",
+      "section": "p-extra",
+      "label": "העשרה",
+      "tractate": "peah"
+    },
+    {
+      "id": "1xJFIYNKaNUUYVsjFuR8uA_gc59hBc3zd",
+      "title": "מסכת פאה: דרמה בגורן",
+      "section": "p-extra",
+      "label": "העשרה",
+      "tractate": "peah",
+      "note": "נושא קשור: פרק א׳, משנה ו׳. מספר המשנה אינו מופיע בשם הסרטון."
+    },
+    {
+      "id": "1Qb4XLcWAR2qD16O1v72m_YawHveBbeOx",
+      "title": "מסכת פאה: הדרמה בשדה",
+      "section": "p-extra",
+      "label": "העשרה",
+      "tractate": "peah",
+      "note": "נושא קשור: פרק ד׳, משנה ט׳. מספר המשנה אינו מופיע בשם הסרטון."
+    },
+    {
+      "id": "1wVEp0zrhMrZ05L_lMx8E-0XZqBluhRhZ",
+      "title": "מסע הקציר — מהשדה אל הנפש",
+      "section": "p-extra",
+      "label": "העשרה",
+      "tractate": "peah"
+    },
+    {
+      "id": "1MXr6lCAuQEGCbSyGz8Yve9RAtG6Hz6VU",
+      "title": "מציאות חייה של המשנה",
+      "section": "p-extra",
+      "label": "העשרה",
+      "tractate": "peah"
+    },
+    {
+      "id": "1qJ20vOReR88ox8xxA9eyDReRdB3vANr7",
+      "title": "עולמו של החקלאי בימי המשנה",
+      "section": "p-extra",
+      "label": "העשרה",
+      "tractate": "peah"
+    },
+    {
+      "id": "1rBoswnucYJaVs8xGXUtacdOw8GDzegOB",
+      "title": "פאה — הקציר, הקודש והאדם",
+      "section": "p-extra",
+      "label": "העשרה",
+      "tractate": "peah",
+      "note": "נושא קשור: פרק ד׳, משנה ז׳. מספר המשנה אינו מופיע בשם הסרטון."
+    },
+    {
+      "id": "1JKP6jERcZxpmHbnrzkWopCf37LPAu2GK",
+      "title": "קניין, עוני והחקלאי התנאי",
+      "section": "p-extra",
+      "label": "העשרה",
+      "tractate": "peah"
+    }
+  ],
+  "previousCommit": "4ffd04c17282e437a4016007bb07a9e270218363"
+}
