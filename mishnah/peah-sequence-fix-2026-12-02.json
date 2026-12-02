@@ -1,0 +1,344 @@
+{
+  "previous": "409f73c813d3986e37d2ee5cae1a53c6f4eda30a",
+  "policy": "Preserve audited content assignments; focused study sequence only by default, separate reviews, combined topics, uncertain content. Secondary cards use original titles. No source media deleted.",
+  "focused": [
+    {
+      "id": "1d0g0WSOYHEOBxh4NGGkqvMVQ0u7_QJUN",
+      "title": "פרק א׳, משנה ב׳ — שיעור הפאה",
+      "sourceTitle": "פרק א׳, משנה ב׳",
+      "note": ""
+    },
+    {
+      "id": "1wVEp0zrhMrZ05L_lMx8E-0XZqBluhRhZ",
+      "title": "פרק א׳, משנה ג׳ — מסע הקציר — מהשדה אל הנפש",
+      "sourceTitle": "מסע הקציר — מהשדה אל הנפש",
+      "note": ""
+    },
+    {
+      "id": "1jE37VCEdeyO0GyJUvV3gUkbHxM3sj7y3",
+      "title": "פרק א׳, משנה ג׳ — נוטל מאמצע השדה",
+      "sourceTitle": "פרק ב׳ — נוטל מאמצע השדה",
+      "note": "שם הקובץ מציין פרק ב׳, אך תוכנו עוסק בעיקר במיקום הפאה, נושא א׳ ג׳."
+    },
+    {
+      "id": "1JKP6jERcZxpmHbnrzkWopCf37LPAu2GK",
+      "title": "פרק א׳, משנה ד׳ — קניין, עוני והחקלאי התנאי",
+      "sourceTitle": "קניין, עוני והחקלאי התנאי",
+      "note": "קשור גם לא׳ ו׳ ולו׳ א׳; העיקר הוא תנאי 'ונשמר'."
+    },
+    {
+      "id": "1xJFIYNKaNUUYVsjFuR8uA_gc59hBc3zd",
+      "title": "פרק א׳, משנה ו׳ — דרמה בגורן — מירוח והפקר",
+      "sourceTitle": "מסכת פאה: דרמה בגורן",
+      "note": "הסרטון מזכיר ד׳ י״א, אבל התוכן המרכזי מתאים לא׳ ו׳; ד׳ י״א עוסקת בחורי נמלים."
+    },
+    {
+      "id": "1PZoIc-Jvo7-Y9Ka2FpGRYC-lcYCqCtQ-",
+      "title": "פרק א׳, משנה ו׳ — מבט לעומק — מירוח ומעשרות",
+      "sourceTitle": "פרק א׳, משנה ו׳ — מבט לעומק",
+      "note": ""
+    },
+    {
+      "id": "1p-OD5eD7pIW811V5sCBZhhW3IXjTe9sE",
+      "title": "פרק ב׳, משנה ה׳ — כלאים וגבולות הנתינה",
+      "sourceTitle": "פרק ב׳, משנה ה׳ — כלאים וגבולות הנתינה",
+      "note": ""
+    },
+    {
+      "id": "1hBfhjUe6AjIuSw3cQSYU48dWs_r1A7sk",
+      "title": "פרק ב׳, משניות ז׳, ח׳ — השדה החרב — קציר באונס",
+      "sourceTitle": "פרק ב׳, משנה ח׳ — השדה החרב",
+      "note": ""
+    },
+    {
+      "id": "1aj7irFaYRWsRzI1_4Tg_J3wnQrBJF-g-",
+      "title": "פרק ג׳, משנה א׳ — מלבנות התבואה",
+      "sourceTitle": "פרק ג׳ — מלבנות תבואה",
+      "note": ""
+    },
+    {
+      "id": "1yy7jhoR9-ifUVtKKIGffHftE9c0V7cMy",
+      "title": "פרק ד׳, משנה ג׳ — מניעת השתלטות על הפאה",
+      "sourceTitle": "פרק ד׳, משנה ג׳",
+      "note": ""
+    },
+    {
+      "id": "1rBoswnucYJaVs8xGXUtacdOw8GDzegOB",
+      "title": "פרק ד׳, משנה ז׳ — הקציר, הקודש והאדם",
+      "sourceTitle": "פאה — הקציר, הקודש והאדם",
+      "note": ""
+    },
+    {
+      "id": "1Qb4XLcWAR2qD16O1v72m_YawHveBbeOx",
+      "title": "פרק ד׳, משנה ט׳ — הדרמה בשדה — זכייה עבור עני אחר",
+      "sourceTitle": "מסכת פאה: הדרמה בשדה",
+      "note": ""
+    },
+    {
+      "id": "1bhkunB7KXzi73URXnDniorSxpWazylKH",
+      "title": "פרק ו׳, משנה ב׳ — גבולות הזיכרון — סמוך לגפה ולגדיש",
+      "sourceTitle": "פרק ו׳ — גבולות הזיכרון",
+      "note": ""
+    },
+    {
+      "id": "1Ea9KObcDwOAGPk1yj467OYKy_9T5nvAA",
+      "title": "פרק ו׳, משניות ה׳, ו׳ — דין שכחה — מספר העומרים וגודלם",
+      "sourceTitle": "פרק ג׳, משנה ז׳ — דין שכחה",
+      "note": "כותרת הקובץ ג׳ ז׳ שגויה; התוכן עוסק בעיקר בו׳ ה׳–ו׳."
+    },
+    {
+      "id": "1kVyB5aI70gLoqrWhpJscmm-TZkGX-3T5",
+      "title": "פרק ו׳, משניות ו׳, ח׳ — העומר הענק — שתי סאות וקמה",
+      "sourceTitle": "פרק ו׳, משנה ג׳ — העומר הענק",
+      "note": "שם הקובץ ו׳ ג׳ שגוי. הנושא העיקרי הוא ו׳ ו׳; הסרטון גם מערב את דין קמה מצלת בו׳ ח׳."
+    },
+    {
+      "id": "1sI4dEt3QUVgVyoqZLJlZAZt1I4sOfGk7",
+      "title": "פרק ו׳, משנה ח׳ — עומר כנגד קמה",
+      "sourceTitle": "פרק ו׳, משנה ד׳ — עומר כנגד קמה",
+      "note": "הכותרת ו׳ ד׳ שגויה; דין קמה מצלת את העומר הוא ו׳ ח׳."
+    }
+  ],
+  "counts": {
+    "ממוקד": 16,
+    "סקירה": 9,
+    "משולב": 5,
+    "זיקה": 9
+  },
+  "all": [
+    {
+      "id": "1d0g0WSOYHEOBxh4NGGkqvMVQ0u7_QJUN",
+      "section": "p-a",
+      "title": "פרק א׳, משנה ב׳ — שיעור הפאה",
+      "kind": "ממוקד"
+    },
+    {
+      "id": "1wVEp0zrhMrZ05L_lMx8E-0XZqBluhRhZ",
+      "section": "p-a",
+      "title": "פרק א׳, משנה ג׳ — מסע הקציר — מהשדה אל הנפש",
+      "kind": "ממוקד"
+    },
+    {
+      "id": "1jE37VCEdeyO0GyJUvV3gUkbHxM3sj7y3",
+      "section": "p-a",
+      "title": "פרק א׳, משנה ג׳ — נוטל מאמצע השדה",
+      "kind": "ממוקד"
+    },
+    {
+      "id": "1JKP6jERcZxpmHbnrzkWopCf37LPAu2GK",
+      "section": "p-a",
+      "title": "פרק א׳, משנה ד׳ — קניין, עוני והחקלאי התנאי",
+      "kind": "ממוקד"
+    },
+    {
+      "id": "1xJFIYNKaNUUYVsjFuR8uA_gc59hBc3zd",
+      "section": "p-a",
+      "title": "פרק א׳, משנה ו׳ — דרמה בגורן — מירוח והפקר",
+      "kind": "ממוקד"
+    },
+    {
+      "id": "1PZoIc-Jvo7-Y9Ka2FpGRYC-lcYCqCtQ-",
+      "section": "p-a",
+      "title": "פרק א׳, משנה ו׳ — מבט לעומק — מירוח ומעשרות",
+      "kind": "ממוקד"
+    },
+    {
+      "id": "1p-OD5eD7pIW811V5sCBZhhW3IXjTe9sE",
+      "section": "p-b",
+      "title": "פרק ב׳, משנה ה׳ — כלאים וגבולות הנתינה",
+      "kind": "ממוקד"
+    },
+    {
+      "id": "1hBfhjUe6AjIuSw3cQSYU48dWs_r1A7sk",
+      "section": "p-b",
+      "title": "פרק ב׳, משניות ז׳, ח׳ — השדה החרב — קציר באונס",
+      "kind": "ממוקד"
+    },
+    {
+      "id": "1aj7irFaYRWsRzI1_4Tg_J3wnQrBJF-g-",
+      "section": "p-c",
+      "title": "פרק ג׳, משנה א׳ — מלבנות התבואה",
+      "kind": "ממוקד"
+    },
+    {
+      "id": "1yy7jhoR9-ifUVtKKIGffHftE9c0V7cMy",
+      "section": "p-d",
+      "title": "פרק ד׳, משנה ג׳ — מניעת השתלטות על הפאה",
+      "kind": "ממוקד"
+    },
+    {
+      "id": "1rBoswnucYJaVs8xGXUtacdOw8GDzegOB",
+      "section": "p-d",
+      "title": "פרק ד׳, משנה ז׳ — הקציר, הקודש והאדם",
+      "kind": "ממוקד"
+    },
+    {
+      "id": "1Qb4XLcWAR2qD16O1v72m_YawHveBbeOx",
+      "section": "p-d",
+      "title": "פרק ד׳, משנה ט׳ — הדרמה בשדה — זכייה עבור עני אחר",
+      "kind": "ממוקד"
+    },
+    {
+      "id": "1bhkunB7KXzi73URXnDniorSxpWazylKH",
+      "section": "p-f",
+      "title": "פרק ו׳, משנה ב׳ — גבולות הזיכרון — סמוך לגפה ולגדיש",
+      "kind": "ממוקד"
+    },
+    {
+      "id": "1Ea9KObcDwOAGPk1yj467OYKy_9T5nvAA",
+      "section": "p-f",
+      "title": "פרק ו׳, משניות ה׳, ו׳ — דין שכחה — מספר העומרים וגודלם",
+      "kind": "ממוקד"
+    },
+    {
+      "id": "1kVyB5aI70gLoqrWhpJscmm-TZkGX-3T5",
+      "section": "p-f",
+      "title": "פרק ו׳, משניות ו׳, ח׳ — העומר הענק — שתי סאות וקמה",
+      "kind": "ממוקד"
+    },
+    {
+      "id": "1sI4dEt3QUVgVyoqZLJlZAZt1I4sOfGk7",
+      "section": "p-f",
+      "title": "פרק ו׳, משנה ח׳ — עומר כנגד קמה",
+      "kind": "ממוקד"
+    },
+    {
+      "id": "14OFthcl37NMk5XIPbUilhcrrzkBMIKVg",
+      "section": "p-overview",
+      "title": "חקלאות ורווחה בעת העתיקה",
+      "kind": "סקירה"
+    },
+    {
+      "id": "1Zc7Jhzqx1R33MDFmaB4lG0dBFJfrZ6wS",
+      "section": "p-overview",
+      "title": "יסודות מצוות הפאה",
+      "kind": "סקירה"
+    },
+    {
+      "id": "1GS1L_ueraSPEwWQMPNEqZFBf-hJfKsAI",
+      "section": "p-overview",
+      "title": "כלכלת החסד — משנה פאה",
+      "kind": "סקירה"
+    },
+    {
+      "id": "1ef-p8iFRYe0QYres2ETpKzKpmyIK8xGU",
+      "section": "p-overview",
+      "title": "מסכת פאה: מתנות עניים",
+      "kind": "סקירה"
+    },
+    {
+      "id": "174sBHXu9ghY521na3jvM6PzLzbQY1GFC",
+      "section": "p-overview",
+      "title": "מערכת הרווחה: מסכת פאה",
+      "kind": "סקירה"
+    },
+    {
+      "id": "1lvqC1FZPOAMr5Ie2NE21O2WtbuEJFn9Q",
+      "section": "p-overview",
+      "title": "מצוות חקלאיות ושורשי הצדקה",
+      "kind": "סקירה"
+    },
+    {
+      "id": "1RjKqNuaTuihq36hQ9j0Uw8tF1-tmS9IV",
+      "section": "p-overview",
+      "title": "פרק א׳ — הלכות קציר",
+      "kind": "סקירה"
+    },
+    {
+      "id": "1tc91HJHM2P40e0yVPI2NhGZUwAqh2ct7",
+      "section": "p-overview",
+      "title": "חקלאות עתיקה — אידיאל ומציאות",
+      "kind": "סקירה"
+    },
+    {
+      "id": "1qJ20vOReR88ox8xxA9eyDReRdB3vANr7",
+      "section": "p-overview",
+      "title": "עולמו של החקלאי בימי המשנה",
+      "kind": "סקירה"
+    },
+    {
+      "id": "1jXDTIjZPBuyTwW85SnQg30JhO4cJqvfd",
+      "section": "p-extra",
+      "title": "הדי הקדמונים: שפה והלכה במשנה",
+      "kind": "משולב"
+    },
+    {
+      "id": "1vBDzRkelsL0EsmnHfof7OthSyYKB2rPy",
+      "section": "p-extra",
+      "title": "יסודות רבניים: הלכה ומעשה",
+      "kind": "משולב"
+    },
+    {
+      "id": "1NUtrwqDqyS2D5RhtWNKkG_vGhqQmh9pk",
+      "section": "p-extra",
+      "title": "המציאות הנסתרת במשנה",
+      "kind": "משולב"
+    },
+    {
+      "id": "1bXaClMfHxO9RUHcFcPy3MXDZzbT3SQAr",
+      "section": "p-extra",
+      "title": "חוק ושפה בעת העתיקה",
+      "kind": "משולב"
+    },
+    {
+      "id": "1MXr6lCAuQEGCbSyGz8Yve9RAtG6Hz6VU",
+      "section": "p-extra",
+      "title": "מציאות חייה של המשנה",
+      "kind": "משולב"
+    },
+    {
+      "id": "1yR6QAMABKWQ91xdlAO8291tIuq920yqU",
+      "section": "p-review",
+      "title": "פרק ד׳, משנה ח׳ — חוסר קרקע והפקר",
+      "kind": "זיקה"
+    },
+    {
+      "id": "1Ryim01amcChqtJ-3TtwI9I8rgurDYVi2",
+      "section": "p-review",
+      "title": "פרק א׳, משנה ד׳ — חוצצין",
+      "kind": "זיקה"
+    },
+    {
+      "id": "1MBjzmF9i9nUnhhCR2vHR9QXH-ShQhD8u",
+      "section": "p-review",
+      "title": "פרק ד׳, משנה ב׳",
+      "kind": "זיקה"
+    },
+    {
+      "id": "1QJYHaOsP4sbvUOhNnyfdNiAqDsMeBhQy",
+      "section": "p-review",
+      "title": "פרק ו׳, משנה ט׳",
+      "kind": "זיקה"
+    },
+    {
+      "id": "1IhF3WzEhJFYdXws10RFxIwrl8Wj4b5UV",
+      "section": "p-review",
+      "title": "הגדיש והעומר השכוח",
+      "kind": "זיקה"
+    },
+    {
+      "id": "1UICwUlP8FJBpE-rwIp-x1LOfeEXmt9sP",
+      "section": "p-review",
+      "title": "פרק ו׳, משנה ח׳",
+      "kind": "זיקה"
+    },
+    {
+      "id": "1-ac_tqHBhuXeAsU0Jxm9M0aVsBdqwSbg",
+      "section": "p-review",
+      "title": "פרק ג׳, משנה ח׳ — גבולות השכחה",
+      "kind": "זיקה"
+    },
+    {
+      "id": "19kjpKOvRRmROlAVMyRxIL7mM2uPnUQ3-",
+      "section": "p-review",
+      "title": "פרק ו׳, משנה ב׳ — העומר הענק",
+      "kind": "זיקה"
+    },
+    {
+      "id": "1Mu2eESjAUU6MBlz2C4102NzUy_zb6c--",
+      "section": "p-review",
+      "title": "פרק ז׳, משנה א׳",
+      "kind": "זיקה"
+    }
+  ]
+}
